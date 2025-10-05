@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>খুচরাকাম - লোকাল সার্ভিস মার্কেটপ্লেস | Khuchrakam - Local Service Marketplace</title>
+    <meta name="description" content="খুচরাকাম - বাংলাদেশের প্রথম স্থানীয় সার্ভিস মার্কেটপ্লেস। ইলেকট্রিক, স্যানিটারি, ডেলিভারি, গ্যাস লাইন, পরিষ্কারকরণ এবং অন্যান্য সেবা খুঁজুন বা অফার করুন।">
+    <meta name="keywords" content="খুচরাকাম, Khuchrakam, local service Bangladesh, ইলেকট্রিক কাজ, স্যানিটারি কাজ, ডেলিভারি সার্ভিস, গ্যাস লাইন সার্ভিস, পরিষ্কারকরণ সার্ভিস, হাউসহোল্ড কাজ, বাজার করে দেওয়া, ট্রান্সপোর্ট সার্ভিস, বাংলাদেশ স্থানীয় সেবা, job posting Bangladesh, কাজ খুঁজুন, জব পোস্ট করুন">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap');
+        body { 
+            font-family: 'Hind Siliguri', sans-serif;
+        }
+        .category-card:hover {
+            transform: translateY(-2px);
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="font-sans">
+    <div class="min-h-screen bg-gray-100 text-gray-800">
+        <!-- Header -->
+        <header class="bg-green-600 text-white p-4 shadow-lg">
+            <div class="container mx-auto">
+                <h1 class="text-2xl font-bold">খুচরাকাম</h1>
+                <p class="text-sm">লোকাল সার্ভিস মার্কেটপ্লেস – জব পোস্ট করুন, কাজ খুঁজুন</p>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="bg-white p-8 text-center shadow">
+            <div class="container mx-auto">
+                <h2 class="text-3xl font-bold mb-2">আপনার কাজের লোক খুঁজুন</h2>
+                <p class="mb-4">অথবা কাজ খুঁজে নিজেই আয় করুন</p>
+                <div class="space-x-4">
+                    <button class="bg-green-600 text-white px-6 py-3 rounded-lg hover:bg-green-700 font-semibold">
+                        জব পোস্ট করুন
+                    </button>
+                    <button class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 font-semibold">
+                        কাজ খুঁজুন
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories -->
+        <section class="p-6 container mx-auto">
+            <h3 class="text-2xl font-bold text-center mb-6">সেবার ক্যাটাগরিসমূহ</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="category-card bg-white p-4 rounded-lg shadow hover:shadow-lg text-center cursor-pointer border border-green-100">
+                    <p class="font-semibold">ইলেকট্রিক</p>
+                    <p class="text-sm text-gray-600">বৈদ্যুতিক কাজ</p>
+                </div>
+                <div class="category-card bg-white p-4 rounded-lg shadow hover:shadow-lg text-center cursor-pointer border border-green-100">
+                    <p class="font-semibold">স্যানিটারি</p>
+                    <p class="text-sm text-gray-600">প্লাম্বিং কাজ</p>
+                </div>
+                <div class="category-card bg-white p-4 rounded-lg shadow hover:shadow-lg text-center cursor-pointer border border-green-100">
+                    <p class="font-semibold">ডেলিভারি</p>
+                    <p class="text-sm text-gray-600">ডেলিভারি সার্ভিস</p>
+                </div>
+                <div class="category-card bg-white p-4 rounded-lg shadow hover:shadow-lg text-center cursor-pointer border border-green-100">
+                    <p class="font-semibold">গ্যাস লাইন</p>
+                    <p class="text-sm text-gray-600">গ্যাস সংযোগ</p>
+                </div>
+                <div class="category-card bg-white p-4 rounded-lg shadow hover:shadow-lg text-center cursor-pointer border border-green-100">
+                    <p class="font-semibold">বাজার করে দেওয়া</p>
+                    <p class="text-sm text-gray-600">বাজার সংক্রান্ত</p>
+                </div>
+                <div class="category-card bg-white p-4 rounded-lg shadow hover:shadow-lg text-center cursor-pointer border border-green-100">
+                    <p class="font-semibold">পরিষ্কার</p>
+                    <p class="text-sm text-gray-600">ক্লিনিং সার্ভিস</p>
+                </div>
+                <div class="category-card bg-white p-4 rounded-lg shadow hover:shadow-lg text-center cursor-pointer border border-green-100">
+                    <p class="font-semibold">ট্রান্সপোর্ট</p>
+                    <p class="text-sm text-gray-600">পরিবহন সার্ভিস</p>
+                </div>
+                <div class="category-card bg-white p-4 rounded-lg shadow hover:shadow-lg text-center cursor-pointer border border-green-100">
+                    <p class="font-semibold">হাউসহোল্ড</p>
+                    <p class="text-sm text-gray-600">গৃহস্থালি কাজ</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- How it works -->
+        <section class="bg-white p-8 shadow mt-6">
+            <div class="container mx-auto">
+                <h3 class="text-2xl font-bold mb-6 text-center">খুচরাকাম কিভাবে কাজ করে?</h3>
+                <ol class="list-decimal pl-6 space-y-3 text-left max-w-2xl mx-auto">
+                    <li class="p-2 bg-green-50 rounded"><strong>ফ্রি রেজিস্ট্রেশন করুন</strong> (জব পোস্টার বা জব সিকার হিসেবে)</li>
+                    <li class="p-2 bg-blue-50 rounded"><strong>প্রথম ৩টা জব পোস্ট ফ্রি</strong> (পোস্টারের জন্য)</li>
+                    <li class="p-2 bg-green-50 rounded"><strong>প্রথম ৫টা জব ফ্রি</strong> (সিকারের জন্য)</li>
+                    <li class="p-2 bg-blue-50 rounded"><strong>রেটিং ও রিভিউ সিস্টেম</strong> থাকবে উভয়ের জন্য</li>
+                    <li class="p-2 bg-green-50 rounded"><strong>বিকাশ, নগদ, রকেট, সেলফিন</strong> – সব পেমেন্ট সাপোর্ট</li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Benefits -->
+        <section class="p-8 bg-gray-50 mt-6">
+            <div class="container mx-auto">
+                <h3 class="text-2xl font-bold mb-6 text-center">খুচরাকাম এর সুবিধাসমূহ</h3>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="text-center p-4">
+                        <div class="bg-green-100 w-16 h-16 rounded-full mx-auto mb-3 flex items-center justify-center">
+                            <span class="text-2xl">🚀</span>
+                        </div>
+                        <h4 class="font-bold mb-2">দ্রুত সেবা</h4>
+                        <p class="text-sm">কয়েক মিনিটের মধ্যে সেবা প্রদানকারী খুঁজে নিন</p>
+                    </div>
+                    <div class="text-center p-4">
+                        <div class="bg-blue-100 w-16 h-16 rounded-full mx-auto mb-3 flex items-center justify-center">
+                            <span class="text-2xl">💰</span>
+                        </div>
+                        <h4 class="font-bold mb-2">সাশ্রয়ী মূল্য</h4>
+                        <p class="text-sm">যৌক্তিক মূল্যে মানসম্মত সেবা পান</p>
+                    </div>
+                    <div class="text-center p-4">
+                        <div class="bg-green-100 w-16 h-16 rounded-full mx-auto mb-3 flex items-center justify-center">
+                            <span class="text-2xl">⭐</span>
+                        </div>
+                        <h4 class="font-bold mb-2">ভেরিফাইড প্রোভাইডার</h4>
+                        <p class="text-sm">যাচাইকৃত এবং রেটিংপ্রাপ্ত সেবাদাতা</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-gray-800 text-gray-200 p-6 mt-6">
+            <div class="container mx-auto text-center">
+                <h4 class="text-xl font-bold mb-2">খুচরাকাম | Khuchrakam</h4>
+                <p class="mb-2">বাংলাদেশের বিশ্বস্ত স্থানীয় সেবা মার্কেটপ্লেস</p>
+                <p class="text-sm">© 2025 খুচরাকাম | Local Service Marketplace Bangladesh</p>
+                <p class="text-xs mt-2 text-gray-400">Keywords: খুচরাকাম, Khuchrakam, local service Bangladesh, ইলেকট্রিক কাজ, স্যানিটারি কাজ, ডেলিভারি সার্ভিস</p>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // Simple interactivity
+        document.querySelectorAll('button').forEach(button => {
+            button.addEventListener('click', function() {
+                const buttonText = this.textContent;
+                if(buttonText.includes('জব পোস্ট')) {
+                    alert('শীঘ্রই আসছে: জব পোস্টিং সিস্টেম');
+                } else if(buttonText.includes('কাজ খুঁজুন')) {
+                    alert('শীঘ্রই আসছে: কাজ খুঁজুন সিস্টেম');
+                }
+            });
+        });
+
+        document.querySelectorAll('.category-card').forEach(card => {
+            card.addEventListener('click', function() {
+                const category = this.querySelector('.font-semibold').textContent;
+                alert(`ক্যাটাগরি নির্বাচন: ${category}\nশীঘ্রই এই ক্যাটাগরির সেবা প্রদানকারীর তালিকা দেখানো হবে`);
+            });
+        });
+    </script>
+</body>
+</html>
